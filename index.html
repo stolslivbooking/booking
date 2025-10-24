@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bookingkalender</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f0f0f0;
+    }
+    header {
+      background: #0077cc;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      margin-top: 1rem;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    iframe {
+      width: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bestill tid</h1>
+    <p>Velg tidspunkt i kalenderen og fyll ut skjemaet</p>
+  </header>
+
+  <section>
+    <h2>📅 Kalender</h2>
+    <!-- Erstatt med din egen Google Kalender embed-lenke -->
+    <iframe 
+      src="https://calendar.google.com/calendar/embed?src=din_kalender_id%40group.calendar.google.com&ctz=Europe%2FOslo" 
+      style="height: 600px;">
+    </iframe>
+  </section>
+
+  <section>
+    <h2>📝 Bestillingsskjema</h2>
+    <!-- Erstatt med din egen Google Forms embed-lenke -->
+    <iframe 
+      src="https://docs.google.com/forms/d/e/din_skjema_id/viewform?embedded=true" 
+      style="height: 800px;">
+    </iframe>
+  </section>
+
+</body>
+</html>
